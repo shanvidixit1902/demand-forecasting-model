@@ -42,5 +42,4 @@ for col, encoder in label_encoders.items():
 
 if st.button("Predict"):
     prediction = model.predict(input_data)[0]
-    st.success(f"Predicted Demand: {int(prediction)}")
-    
+    st.success(f"Predicted Demand: {int(prediction)} Units")
