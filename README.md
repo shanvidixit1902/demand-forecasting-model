@@ -53,6 +53,8 @@ pip install streamlit xgboost scikit-learn seaborn matplotlib pandas numpy
 - **Preprocessing:** Categorical feature encoding via saved `label_encoders.pkl`
 - **Performance:**
 
+| Metric | Value |
+| :--- | ---: |
 | Mean Absolute Error (MAE) | 5.1974 |
 | Mean Squared Error (MSE) | 67.1701 |
 | Root Mean Squared Error (RMSE) | 8.1957 |
