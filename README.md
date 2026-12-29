@@ -52,9 +52,14 @@ pip install streamlit xgboost scikit-learn seaborn matplotlib pandas numpy
 - **Algorithm:** XGBoost (`xgboost_demand_model.pkl`)
 - **Preprocessing:** Categorical feature encoding via saved `label_encoders.pkl`
 - **Performance:**
-Mean Absolute Error: 5.1974
-Mean Squared Error: 67.1701
-Root Mean Squared Error: 8.1957
-R²: 0.9695
-Mean Demand: 103.90
-RMSE % of Mean: 34.22%
+***Mean Absolute Error:*** 5.1974
+
+***Mean Squared Error:*** 67.1701
+
+***Root Mean Squared Error:*** 8.1957
+
+***R²:*** 0.9695
+
+***Mean Demand:*** 103.90
+
+***RMSE % of Mean:*** 34.22%
